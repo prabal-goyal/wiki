@@ -1,60 +1,85 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Infinite Portfolio
 
-# Prabal Goyal - Infinite Portfolio
+Hi, I'm **Prabal Goyal**.  
+This is my interactive AI portfolio - a fast, terminal-style experience where you can explore my work, skills, and projects by asking topics like a mini wiki.
 
-An interactive, AI-powered portfolio that feels like a tiny personal wiki.
-Ask about skills, projects, and work impact, and get fast, contextual answers with a terminal-inspired UI.
+Instead of a static "About Me" page, I wanted something that feels alive:
+- streaming responses,
+- contextual summaries,
+- and dynamic ASCII art per topic.
 
-## Why this is interesting
+## What this project is
 
-- It turns a static portfolio into a conversational experience.
-- It streams responses for a snappy, live feel.
-- It generates ASCII art headers per topic for personality.
-- It is optimized for lower token usage and graceful API errors.
+This app is my personal portfolio interface powered by Gemini.  
+It focuses on my frontend engineering journey, especially React, Next.js, TypeScript, GraphQL, and performance-focused product work.
+
+## Why I built it
+
+I wanted my portfolio to reflect how I actually build:
+- user-first interactions,
+- clean developer experience,
+- practical performance improvements,
+- and a little creativity.
+
+## Features
+
+- Interactive topic search (skills, work, projects, tools)
+- Streaming AI responses for quick feedback
+- ASCII art generation for visual personality
+- Curated "About Me" and "Skills" quick actions
+- Friendly API error handling
+- Token-optimized prompts for cost efficiency
 
 ## Tech Stack
 
-- React + TypeScript + Vite
-- Gemini API via `@google/genai`
-- Minimal, retro terminal-style UI
+- **Frontend:** React, TypeScript, Vite
+- **AI:** Gemini API via `@google/genai`
+- **Styling/UI:** Custom minimal terminal-inspired design
 
-## Quick Start
+## Run Locally
 
-**Prerequisites:**  Node.js
+### Prerequisites
+- Node.js 18+
 
-1. Install dependencies
+### Setup
+1. Install dependencies:
    ```bash
    npm install
    ```
-2. Add your API key in `.env`
+2. Create a `.env` file:
    ```env
-   GEMINI_API_KEY=your_key_here
+   GEMINI_API_KEY=your_api_key_here
    ```
    `API_KEY` is also supported.
-3. Start development server
+3. Start the app:
    ```bash
    npm run dev
    ```
-4. Build for production
-   ```bash
-   npm run build
-   ```
+
+### Build
+```bash
+npm run build
+```
 
 ## Environment Variables
 
-- `GEMINI_API_KEY` (recommended)
+- `GEMINI_API_KEY` (preferred)
 - `API_KEY` (fallback)
 
-## What it can answer
+## Example topics to try
 
-- "Who is Prabal Goyal?"
-- "What did he build at VoxturrLabs?"
-- "How does he use GraphQL and Next.js?"
-- "Tell me about Auto Server Client"
+- `Prabal Goyal`
+- `VoxturrLabs`
+- `Next.js`
+- `GraphQL`
+- `Auto Server Client`
+- `Playwright`
 
 ## Notes
 
-- If you hit Gemini free-tier limits, wait briefly and retry.
-- Model names can be changed from `services/geminiService.ts`.
+- If you're on free-tier Gemini limits, you may hit temporary quota/rate limits.
+- Model and prompt behavior can be tuned in `services/geminiService.ts`.
+
+---
+
+Built with focus and curiosity by **Prabal Goyal**.
